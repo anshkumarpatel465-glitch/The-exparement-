@@ -1,0 +1,383 @@
+/* -------------------------------
+   VIRTUAL BIOLOGY LAB STYLESHEET
+   Author: Ansh Kumar & Team
+--------------------------------*/
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BASE ===== */
+body {
+  background-color: #0a0f1a;
+  color: #e0e6ed;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  background: rgba(10, 15, 26, 0.95);
+  box-shadow: 0 2px 20px rgba(0, 255, 200, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #00ffc8;
+  text-shadow: 0 0 10px #00ffc8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: #e0e6ed;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #00ffc8;
+  text-shadow: 0 0 8px #00ffc8;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #101830 0%, #070b13 100%);
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content span {
+  color: #00ffc8;
+  text-shadow: 0 0 10px #00ffc8;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 2rem;
+  color: #b8c3d1;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #00ffc8, #00b3ff);
+  color: #0a0f1a;
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #00ffc8;
+}
+
+/* ===== FEATURES ===== */
+.features {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.features h2 {
+  font-size: 2rem;
+  color: #00ffc8;
+  margin-bottom: 2rem;
+}
+
+.feature-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.feature {
+  background: #121b2e;
+  padding: 1.5rem;
+  border-radius: 15px;
+  width: 280px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.1);
+  transition: 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.3);
+}
+
+.feature img {
+  width: 80px;
+  margin: auto;
+}
+
+.feature h3 {
+  color: #00ffc8;
+  margin: 1rem 0;
+}
+
+/* ===== SECTION TITLES ===== */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #00ffc8;
+  margin-top: 3rem;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #b8c3d1;
+  margin-bottom: 2rem;
+}
+
+/* ===== EXPERIMENTS ===== */
+.experiment-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.experiment-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.experiment-card {
+  background: #121b2e;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 280px;
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.1);
+  transition: 0.3s;
+}
+
+.experiment-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.3);
+}
+
+.experiment-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.experiment-card h3 {
+  margin: 1rem 0;
+  color: #00ffc8;
+}
+
+.experiment-card p {
+  padding: 0 1rem;
+  color: #b8c3d1;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== NOTES ===== */
+.notes-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.note-card {
+  background: #121b2e;
+  border-radius: 15px;
+  padding: 1.5rem;
+  width: 260px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.1);
+  transition: 0.3s;
+}
+
+.note-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.3);
+}
+
+.note-card h3 {
+  color: #00ffc8;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== ABOUT ===== */
+.about-section {
+  padding: 4rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  color: #b8c3d1;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.2);
+}
+
+/* ===== CONTACT ===== */
+.contact-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  background: #121b2e;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.1);
+}
+
+.contact-form label {
+  display: block;
+  text-align: left;
+  margin-top: 1rem;
+  color: #00ffc8;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  border: none;
+  border-radius: 10px;
+  background: #0a0f1a;
+  color: #e0e6ed;
+  outline: none;
+}
+
+.contact-form button {
+  margin-top: 1.2rem;
+  width: 100%;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+  color: #b8c3d1;
+}
+
+.contact-info h3 {
+  color: #00ffc8;
+  margin-bottom: 1rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+  border-top: 1px solid rgba(0, 255, 200, 0.1);
+  color: #b8c3d1;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .feature-boxes,
+  .experiment-container,
+  .notes-container,
+  .about-container,
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+  }
+}
